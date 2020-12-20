@@ -7,3 +7,7 @@
 [Installing ValaiNet](Installing-Valai)
 
 [Running client on linux](Running-Client-Linux)
+
+# API Reference
+### API for developing Client
+[Basic Information](Basic-Information)
