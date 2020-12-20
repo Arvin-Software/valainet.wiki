@@ -1,1 +1,3 @@
 As in the front page you are able to see the basic installation steps of Valainet server. In here you will see how to install the system with screenshots so you can understand and proceed with the installation better. Please raise an issue if you are in need of help. Please see the System Requirement page for minimum system requirement to run this software.
+
+In this page we will see how to install LAMP stack in Ubuntu Server 20.04
