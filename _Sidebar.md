@@ -2,4 +2,4 @@
 ### Installation
 [Installation](installation)
 
-[System Requirements](System-requirements)
+[System Requirements](System-requirement)
